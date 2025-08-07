@@ -1,4 +1,4 @@
-# 📄 DRDO PM Answering System (RAG using Gemini & LangChain)
+# DRDO PM Answering System (RAG using Gemini & LangChain)
 
 A GenAI-powered Question-Answering application that allows users to query the **DRDO Procurement Manual (PM-2020)** and receive contextual, beginner-friendly answers. The system integrates **LangChain**, **Google Gemini Pro**, **Hugging Face Embeddings**, and **ChromaDB** to implement a powerful **Retrieval-Augmented Generation (RAG)** pipeline — all through a simple **Streamlit web interface**.
 
